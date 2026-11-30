@@ -1,0 +1,135 @@
+/* CiviLedger design tokens: "security print" system. Light & Dark OKLCH themes. */
+:root {
+  color-scheme: light;
+
+  /* Surfaces: warm certificate paper */
+  --bg:              oklch(0.982 0.006 95);
+  --surface:         oklch(0.996 0.003 95);
+  --surface-sunken:  oklch(0.962 0.008 95);
+  --surface-raised:  oklch(0.998 0.002 95);
+  --surface-glass:   oklch(0.982 0.006 95 / 0.84);
+
+  /* Text: ink with a blue cast */
+  --text:            oklch(0.21  0.03  266);
+  --text-muted:      oklch(0.45  0.025 266);
+  --text-subtle:     oklch(0.60  0.02  266);
+  --text-on-accent:  oklch(0.99  0.004 95);
+
+  /* Lines */
+  --border:          oklch(0.90  0.012 95);
+  --border-strong:   oklch(0.81  0.016 266);
+
+  /* Accent: ultramarine ink */
+  --accent:          oklch(0.50  0.19  264);
+  --accent-hover:    oklch(0.44  0.19  264);
+  --accent-active:   oklch(0.39  0.17  264);
+  --accent-quiet:    oklch(0.952 0.03  264);
+  --accent-border:   oklch(0.84  0.07  264);
+  --accent-glow:     oklch(0.55  0.19  264 / 0.16);
+
+  /* Citron: marketing highlighter + the logo's proof block */
+  --citron:          oklch(0.93  0.15  112);
+  --citron-ink:      oklch(0.42  0.10  112);
+
+  /* Guilloche linework colour (patterns on paper) */
+  --engrave:         oklch(0.50  0.19  264 / 0.14);
+  --engrave-strong:  oklch(0.50  0.19  264 / 0.28);
+
+  /* Focus */
+  --focus-ring:      oklch(0.76  0.16  82);
+
+  /* Semantic */
+  --ok-fg:           oklch(0.46  0.12  155);
+  --ok-bg:           oklch(0.955 0.035 155);
+  --ok-border:       oklch(0.83  0.08  155);
+
+  --warn-fg:         oklch(0.50  0.115 65);
+  --warn-bg:         oklch(0.960 0.05  80);
+  --warn-border:     oklch(0.83  0.09  78);
+
+  --danger-fg:       oklch(0.52  0.185 25);
+  --danger-bg:       oklch(0.958 0.032 25);
+  --danger-border:   oklch(0.85  0.09  25);
+
+  /* Marketing */
+  --warm-bg:         oklch(0.955 0.018 95);
+  --warm-border:     oklch(0.87  0.025 95);
+  --hero-bg:         oklch(0.24  0.08  266);
+  --hero-bg-2:       oklch(0.30  0.11  266);
+  --hero-fg:         oklch(0.975 0.008 95);
+  --hero-fg-muted:   oklch(0.82  0.035 266);
+  --hero-line:       oklch(0.80  0.08  266 / 0.16);
+
+  /* Elevation */
+  --shadow-card:     0 1px 2px oklch(0.21 0.03 266 / 0.05), 0 2px 8px oklch(0.21 0.03 266 / 0.03);
+  --shadow-hover:    0 2px 6px oklch(0.21 0.03 266 / 0.06), 0 14px 32px oklch(0.30 0.10 266 / 0.10);
+  --shadow-overlay:  0 2px 6px oklch(0.21 0.03 266 / 0.08), 0 18px 44px oklch(0.21 0.05 266 / 0.16);
+  --shadow-media:    0 2px 6px oklch(0.21 0.03 266 / 0.06), 0 24px 56px oklch(0.24 0.08 266 / 0.22);
+
+  /* Motion */
+  --ease-out-quart:  cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-expo:   cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast:        150ms;
+  --dur-base:        220ms;
+  --dur-slow:        400ms;
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Surfaces: night ink */
+  --bg:              oklch(0.155 0.02  266);
+  --surface:         oklch(0.195 0.024 266);
+  --surface-sunken:  oklch(0.172 0.02  266);
+  --surface-raised:  oklch(0.235 0.028 266);
+  --surface-glass:   oklch(0.155 0.02  266 / 0.82);
+
+  --text:            oklch(0.94  0.01  95);
+  --text-muted:      oklch(0.74  0.025 266);
+  --text-subtle:     oklch(0.57  0.03  266);
+  /* Accent is lifted to L 0.70 in dark, so text on it goes dark for AA contrast. */
+  --text-on-accent:  oklch(0.17  0.04  266);
+
+  --border:          oklch(0.29  0.03  266);
+  --border-strong:   oklch(0.37  0.04  266);
+
+  --accent:          oklch(0.70  0.15  264);
+  --accent-hover:    oklch(0.75  0.14  264);
+  --accent-active:   oklch(0.65  0.15  264);
+  --accent-quiet:    oklch(0.27  0.07  264);
+  --accent-border:   oklch(0.40  0.11  264);
+  --accent-glow:     oklch(0.70  0.16  264 / 0.20);
+
+  --citron:          oklch(0.90  0.15  112);
+  --citron-ink:      oklch(0.86  0.14  112);
+
+  --engrave:         oklch(0.75  0.12  264 / 0.10);
+  --engrave-strong:  oklch(0.75  0.12  264 / 0.22);
+
+  --focus-ring:      oklch(0.82  0.16  85);
+
+  --ok-fg:           oklch(0.76  0.14  155);
+  --ok-bg:           oklch(0.24  0.05  155);
+  --ok-border:       oklch(0.37  0.08  155);
+
+  --warn-fg:         oklch(0.80  0.13  78);
+  --warn-bg:         oklch(0.26  0.055 75);
+  --warn-border:     oklch(0.40  0.09  75);
+
+  --danger-fg:       oklch(0.75  0.16  25);
+  --danger-bg:       oklch(0.25  0.065 25);
+  --danger-border:   oklch(0.40  0.10  25);
+
+  --warm-bg:         oklch(0.18  0.022 266);
+  --warm-border:     oklch(0.29  0.03  266);
+  --hero-bg:         oklch(0.19  0.06  266);
+  --hero-bg-2:       oklch(0.25  0.09  266);
+  --hero-fg:         oklch(0.965 0.008 95);
+  --hero-fg-muted:   oklch(0.80  0.035 266);
+  --hero-line:       oklch(0.80  0.08  266 / 0.14);
+
+  --shadow-card:     0 1px 2px oklch(0 0 0 / 0.30), 0 2px 10px oklch(0 0 0 / 0.18);
+  --shadow-hover:    0 6px 22px oklch(0 0 0 / 0.40), 0 0 0 1px oklch(0.70 0.15 264 / 0.20);
+  --shadow-overlay:  0 4px 12px oklch(0 0 0 / 0.40), 0 20px 48px oklch(0 0 0 / 0.50);
+  --shadow-media:    0 4px 12px oklch(0 0 0 / 0.38), 0 24px 56px oklch(0 0 0 / 0.50);
+}
