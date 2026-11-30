@@ -13,8 +13,11 @@ Verifiers confirm authenticity and status in seconds, without calling the issuin
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+![Status](https://img.shields.io/badge/status-prototype%20v1-orange)
 
 </div>
+
+> **Status:** This is the first working prototype. It runs end to end, but it isn't production-ready yet. See [Security notes](#security-notes).
 
 ---
 
@@ -179,4 +182,4 @@ The design targets a permissioned consortium network (for example, Hyperledger B
 
 ## License
 
-All rights reserved. Contact the repository owner before using this code.
+Copyright © 2026. All rights reserved. This code is published for review and evaluation only. No permission is granted to copy, modify or redistribute it. See [LICENSE](LICENSE).
